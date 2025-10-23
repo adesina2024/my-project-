@@ -1,0 +1,30 @@
+body{
+    background-color: aqua;
+}
+section{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+div{
+    height: 400px;
+    width: 100%;
+    border: 2px solid black;
+}
+ @media screen and (min-width: 576px) {
+    body{
+        background-color: green;
+    }
+section{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+div{
+    border: 5px solid red;
+}
+}
+img{
+    width: 100%;
+    height: 100%;
+}

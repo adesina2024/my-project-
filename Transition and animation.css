@@ -1,0 +1,29 @@
+ .button{
+    background-color: red;
+    color: blue;
+    width:90px;
+    height:90px;
+    transition-property: height, background-color,width,color ;
+    transition-duration: 10ms;
+    transition-timing-function:ease ;
+    text-align: center;
+}
+
+.button:hover{
+background-color: black;
+color: brown;
+height: 110px;
+width: 110;
+}
+.image{
+    height: 80px;
+    width: 100px;
+    border-radius: 0px;
+    margin-top: 10px;
+    transition-property:border-radius;
+    transition-duration: 10ms;
+    transition-timing-function: ease-in-out;
+}
+.image:hover{
+    border-radius: 50%;
+}

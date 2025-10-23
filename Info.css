@@ -1,0 +1,27 @@
+img{
+    width: 50px;
+    border-radius: 50%;
+    height: 50px;
+    background-color: black;
+}
+.turn{
+    background-color: rgb(59, 57, 57);
+    color: aliceblue;
+    width: 200px;
+    height: 700px;
+    margin-left: 30px;
+    padding-top: 20px;
+}
+.head{
+    display: inline-flex;
+    background-color: black;
+}
+p{
+    margin-left: 10px;
+}
+span{
+    margin-left: 100px;
+}
+.one{
+    margin-left: 10px;
+}

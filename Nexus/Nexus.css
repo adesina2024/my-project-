@@ -1,0 +1,152 @@
+body{
+  height: 1000px;  
+}
+.parent{
+    
+    height: 100px;
+   }
+   .container{
+    top: 0px;
+    max-width: 100%;
+    background-color: white;
+    width: 1250px;
+   /*  top: 0px; */
+    position: fixed;
+   }
+   .mus{
+    text-align: center;
+   }
+.one{  
+   margin-left: 40px;
+}
+a{
+    text-decoration: none;
+    color: black;
+    gap: 20px;
+    width:100% ;
+}
+.azeemah{
+    background-color: lightblue;
+    height: 300px;
+    margin-top: 150px;
+    text-align: center;
+    
+ }
+.two{
+    display: flex;
+    flex-direction: row;
+    margin-left:40px ;
+}
+/* .mus{
+    margin-left: 400px;
+}
+.p{
+    margin-top: 10px;
+    margin-left: 470px;
+} */
+.sol{
+    color: blue;
+}
+.butt{
+    margin-top: 10px;
+    height: 50px;
+    width: 100px;
+    border-radius: 5px;
+    background-color: blue;
+    color: white;
+    
+}
+.musab{
+    background-color: black;
+    color: white;
+    height: 50px;
+
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cards{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.tvc{
+    /* margin-left: 530px; */
+    text-align: center;
+}
+.card1{
+    width: 350px;
+    background-color:lightblue;
+    border-radius: 5px;
+    height: 100PX;
+}
+
+.card2{
+    width: 350px;
+    background-color:lightblue;
+    border-radius: 5px;
+    height: 100px;
+}
+
+.card3{
+    width: 350px;
+    background-color:lightblue;
+    border-radius: 5px;
+    height: 100PX;
+}
+.h{
+    color: blue;
+    margin-left: 20px;
+}
+.d{
+    margin-left: 20px;
+}
+ @media screen and (max-width: 576px){
+    a{
+        color: black;
+           display: flex;
+        flex-direction: column;
+    }
+    .container{
+        height: 160px;
+        background-color:rgb(244, 81, 81);
+    }
+    .one{
+        margin-left: 40px;
+    }
+    .cards{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.azeemah{
+    background-color:rgb(255, 6, 77);
+    height: 200px;
+    
+ }
+ .card1{
+    width: 350px;
+    background-color:rgb(255, 6, 77);
+    border-radius: 5px;
+    height: 100PX;
+}
+
+.card2{
+    width: 350px;
+    background-color:rgb(255, 6, 77);
+    border-radius: 5px;
+    height: 100px;
+}
+
+.card3{
+    width: 350px;
+    background-color:rgb(255, 6, 77);
+    border-radius: 5px;
+    height: 100PX;
+
+ }
+ 

@@ -1,0 +1,131 @@
+
+body{
+    height: 4000px;
+    margin: 0px;
+   flex-wrap: wrap;
+}
+
+.huda{
+       width: 50px;
+       height: 50px;
+       border-radius: 50%;
+       vertical-align: middle;
+       margin-top: 20px;
+       position: absolute;
+        
+}
+
+.parent{
+    padding: 20px;
+    background-color:black;
+    position: fixed;
+    top: 0;
+    width: 1250px;
+   display: flex;
+}
+.heroo{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.two{
+    color: white;
+    margin-left: 55px;
+    margin-top: 10px; 
+    padding: 0px;  
+}
+
+.one{
+    color: white;
+   text-decoration: none;
+   margin-left: 760px;
+   margin-top: 35px;
+   padding: 0px;
+}
+
+.hero{
+    margin-top: 250px;
+}
+
+.box1{  
+    width: 410px;
+    height: 600px;
+    background-color: lightblue;
+}
+.box2{
+    width: 410px;
+    height: 600px;
+    background-color: lightcoral;
+}
+
+.box3{
+    width: 410px;
+    height: 600px;
+   background-color: lightblue;
+}
+.video1{
+    /* width: 410px; */
+   
+    max-width: 100%;
+    max-height: 100%;
+}
+.video2{
+    width: 410px;
+}
+.video3{
+    width: 410px;
+}
+.dls{
+     background-image: url(TVC.jpg);
+    background-size: cover;
+    height: 500px;
+    margin-top: 50px;
+}
+
+.card1{
+     width: 410px;
+    height: 600px;
+    background-color: lightcoral;
+}
+.card2{
+     width: 410px;
+    height: 600px;
+    background-color: lightblue;
+}
+.card3{
+     width: 410px;
+    height: 600px;
+    background-color:lightcoral;
+}
+.cards{
+  display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    
+}
+.virtue{
+    height: 200px;
+    width: 300px;
+}
+.Contact{
+ margin-left: 500px;
+ margin-top: 100px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.musab{
+    background-color: black;
+    color: white;
+    height: 50px;
+
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

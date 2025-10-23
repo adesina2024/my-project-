@@ -1,0 +1,46 @@
+nav ul {
+    list-style: lower-alpha;
+    padding: 70cap;
+    margin: inherit;
+}
+
+.default{
+    background-color: rgb(74, 12, 145);
+    width: 200;
+    font-weight: bolder; 
+    color: rgb(25, 7, 7);
+    font-size: large;
+    height: auto;
+    display: inline;
+    margin: 25px;
+    padding: 25px;
+    border: 15px solid rgb(16, 16, 16);
+}
+ .adjusted{
+    background-color: rgb(232, 109, 21);
+    width: 200;
+    font-weight: bolder; 
+    color: rgb(186, 202, 192);
+    font-size: large;
+    height: 30;
+    display: inline;
+    margin: 25px;
+    padding: 25px;
+    border: 15px solid rgb(16, 16, 16);
+}
+img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+     vertical-align: middle;
+        
+    }
+   
+   
+    .default{
+    display: inline;
+}
+.adjusted{
+    display:block ;
+}
+    

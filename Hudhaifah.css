@@ -1,0 +1,19 @@
+ div{
+     background-color: rgb(224, 224, 247);
+     width: 300px;           
+     margin: 3px;
+     display: flex;  
+    }
+       
+ P{
+     vertical-align: middle;
+     display: inline-block;
+    }
+button{
+    height: 20px;
+    margin-top:30px ;
+}
+body{
+    height: 5000px;
+    background-color: rgb(024, 224, 247);
+}

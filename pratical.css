@@ -1,0 +1,70 @@
+.box{
+width: 150px;
+height: 100px;
+background-color: lightblue;
+margin: 10px;
+position: static;
+}
+.box2{
+    width: 150px;
+    height: 100px;
+    background-color: lightgreen;
+    margin: 10px;
+    position: relative;
+    top: 20px;
+    left: 30px;
+}
+.container{
+    position: absolute;
+    width: 400px;
+    height: 200px;
+    background-color: black;
+}
+.box3{
+    width: 100px;
+    height: 100px;
+    background-color: coral;
+    position: absolute;
+    right: 20px;
+    top: 50px;
+}
+.fixed-box{
+    width: 120px;
+    height: 60px;
+    background-color: gold;
+    position: fixed;
+    top: 10px;
+    right: 10px;
+}
+.sticky-box{
+    padding: 20px;
+    background-color: lightcoral;
+    position: sticky;
+    top: 0;
+}
+.bot{
+    background-color: purple;
+    height: 300px;
+    width: 700px;
+    margin-left: 30px;
+    position: relative;
+}
+button{
+    position: absolute;
+    top: -5px;
+    right: -5px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+

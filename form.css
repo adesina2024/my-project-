@@ -1,0 +1,20 @@
+form{
+    display: flex;
+    flex-direction:column;
+    background-color:  rgb(216, 209, 225);
+    gap: 20px;
+    
+}
+.put{
+    background-color: green;
+    color: bisque;
+    height: 40px;
+}
+section{
+    display: flex;
+    flex-direction: row;
+}
+.text{
+    background-color: black;
+    color: white;
+}

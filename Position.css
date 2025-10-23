@@ -1,0 +1,17 @@
+.video{
+    height: 100%;
+    width: 100%;
+}           
+.video-container{
+    height: 400px;
+    width: 400px;
+    position: relative;
+  
+}
+.span1{
+    position: absolute;
+    bottom: 10px;
+    right: 3px;
+    color: white;
+}
+
